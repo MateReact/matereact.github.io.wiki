@@ -2,6 +2,9 @@ MateReact is a component library built with React and Bootstrap for enterprise g
 
 ## Components
 Card
+
 FormArea
+
 FormItem
+
 TextBox
