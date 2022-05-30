@@ -1,4 +1,4 @@
-Tablo veya Sorgu sonucu elde edilen verileri kullanıcıya göstermek için kullanılmaktadır. [Diğer Componentler](Components)
+Tablo veya Sorgu sonucu elde edilen verileri kullanıcıya göstermek için kullanılmaktadır. [Diğer Componentler](https://github.com/MateReact/matereact.github.io/wiki)
 
 # Layout 
 Bootstrap ve Flex tipi layout destekler.
