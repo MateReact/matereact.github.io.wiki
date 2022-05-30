@@ -1,4 +1,4 @@
-Tablo veya Sorgu sonucu elde edilen verileri kullanıcıya göstermek için kullanılmaktadır.
+Tablo veya Sorgu sonucu elde edilen verileri kullanıcıya göstermek için kullanılmaktadır. [Diğer Componentler](Components)
 
 # Layout 
 Bootstrap ve Flex tipi layout destekler.
