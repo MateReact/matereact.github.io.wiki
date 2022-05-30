@@ -1,0 +1,1 @@
+Text/String türünde veri göstermek için kullanılır.
