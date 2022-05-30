@@ -12,4 +12,4 @@ Layout kategorisinde `Grid Layout` işaretlenmelidir. Kolonların her birisi iç
 * `Minimum Width` : em/rem biriminden en az genişlik verilir. Ekran boyutuna göre kolon otomatik genişleyecektir.
 
 # Column
-## `[DataListTextColumn](DataListTextColumn)` : Text/String veri göstermek için kullanılır.
+## [DataListTextColumn](DataListTextColumn) : Text/String veri göstermek için kullanılır.
