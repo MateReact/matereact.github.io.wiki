@@ -14,7 +14,7 @@ Layout kategorisinde Grid Layout işaretlenmelidir. Kolonların her birisi için
 | ------------- |:-------------:|:-------------:| -----:|
 | onAddNewRow | column, item, index | Yeni bir satır eklendiğinde tetiklenir. | |
 | onValidateRow | rowIndex, item, columns, problems | Satır verilerinin doğruluğunu kontrol etmek için tetiklenir. | `        if (item.stopajOrani != undefined && item.stopajOrani != 0) {
-            if (item.stopajKodu == undefined || item.stopajKodu == "") {
+            if (item.stopajKodu == undefined) {
                 problems["egclStopajKodu"] = { result: "error", rule: "required", message: "Stopaj orani girilen satırda Stopaj Kodu seçmek zorunludur" };
             }
         }` |
