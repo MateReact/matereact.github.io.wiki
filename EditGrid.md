@@ -10,10 +10,14 @@ Layout kategorisinde Grid Layout işaretlenmelidir. Kolonların her birisi için
 * Minimum Width : em/rem biriminden en az genişlik verilir. Ekran boyutuna göre kolon otomatik genişleyecektir.
 
 # Events
-| Event         | Argümanlar    | Açıklama |
-| ------------- |:-------------:| -----:|
-| onAddNewRow | column, item, index | |
-| onValidateRow | rowIndex, item, columns, problems |  |
+| Event         | Argümanlar    | Açıklama | Örnek |
+| ------------- |:-------------:|:-------------:| -----:|
+| onAddNewRow | column, item, index | Yeni bir satır eklendiğinde tetiklenir. | |
+| onValidateRow | rowIndex, item, columns, problems | Satır verilerinin doğruluğunu kontrol etmek için tetiklenir. | `        if (item.stopajOrani != undefined && item.stopajOrani != 0) {
+            if (item.stopajKodu == undefined || item.stopajKodu == "") {
+                problems["egclStopajKodu"] = { result: "error", rule: "required", message: "Stopaj orani girilen satırda Stopaj Kodu seçmek zorunludur" };
+            }
+        }` |
 
 # Column
 ## [EditListColumn](EditListColumn) : Veri göstermek için kullanılır. İçine editör bileşen eklenmelidir.
