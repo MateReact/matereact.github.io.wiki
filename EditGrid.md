@@ -13,8 +13,7 @@ Layout kategorisinde Grid Layout işaretlenmelidir. Kolonların her birisi için
 | Event         | Argümanlar    | Açıklama | Örnek |
 | ------------- |:-------------:|:-------------:| -----:|
 | onAddNewRow | column, item, index | Yeni bir satır eklendiğinde tetiklenir. | |
-| onValidateRow | rowIndex, item, columns, problems | Satır verilerinin doğruluğunu kontrol etmek için tetiklenir. | if (item.stopajOrani != undefined 
-                problems["egclStopajKodu"] = { result: "error", rule: "required", message: "Stopaj orani girilen satırda Stopaj Kodu seçmek zorunludur" };|
+| onValidateRow | rowIndex, item, columns, problems | Satır verilerinin doğruluğunu kontrol etmek için tetiklenir. | problems["egclStopajKodu"] = { result: "error", rule: "required", message: "Stopaj orani girilen satırda Stopaj Kodu seçmek zorunludur" };|
 
 # Column
 ## [EditListColumn](EditListColumn) : Veri göstermek için kullanılır. İçine editör bileşen eklenmelidir.
